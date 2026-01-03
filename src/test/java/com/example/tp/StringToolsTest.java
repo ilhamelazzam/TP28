@@ -29,4 +29,11 @@ class StringToolsTest {
         assertFalse(tools.isLoosePalindrome("abc"));
         assertFalse(tools.isLoosePalindrome(null));
     }
+
+    @Test
+    void normalizeSpaces_behaviour() {
+        assertEquals("hello world", tools.normalizeSpaces("  hello   world  "));
+        assertEquals("", tools.normalizeSpaces(null));
+        assertEquals("a b c", tools.normalizeSpaces("a\nb\tc"));
+    }
 }

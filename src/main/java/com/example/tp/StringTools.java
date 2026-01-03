@@ -29,4 +29,13 @@ public class StringTools {
         }
         return true;
     }
+
+    /**
+     * Normalise les espaces : trim puis rГ©duction des blocs d'espaces/retours
+     * а un seul espace. Retourne "" si s est null.
+     */
+    public String normalizeSpaces(String s) {
+        if (s == null) return "";
+        return s.trim().replaceAll("\\s+", " ");
+    }
 }
